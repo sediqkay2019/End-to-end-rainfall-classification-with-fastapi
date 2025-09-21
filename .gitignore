@@ -1,0 +1,29 @@
+# Ignore model files
+rainfall_model.pkl
+
+# Ignore CatBoost training logs
+catboost_info/
+
+# Ignore MLflow experiment tracking
+mlruns/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.pkl
+
+# Virtual environment
+.venv/
+venv/
+env/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# VSCode settings
+.vscode/
+
+# Mac / Linux system files
+.DS_Store
