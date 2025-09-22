@@ -38,10 +38,10 @@ def main():
     # Model
     best_params = {
         # replace with tuned hyperparams from Optuna
-        "iterations": 200,
-        "depth": 6,
-        "learning_rate": 0.1,
-        "l2_leaf_reg": 3.0
+        'iterations': 204,
+        'depth': 10,
+        'learning_rate': 0.2537256098904227,
+        'l2_leaf_reg': 0.1523369716116791
     }
     final_model = CatBoostClassifier(random_state=42, verbose=0, **best_params)
 
@@ -60,6 +60,7 @@ def main():
     joblib.dump(complete_pipeline, "rainfall_model.pkl")
     print("Model training complete. Saved as rainfall_model.pkl")
 
+    # Example prediction on new data
     data = {
         "day": [1, 2, 3, 4, 5],
         "pressure": [1025.9, 1022.0, 1019.7, 1018.9, 1015.9],
